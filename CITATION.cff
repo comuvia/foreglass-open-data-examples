@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use ForeGlass Open Economic Data or these examples in research or analysis, please cite it as below."
+title: "ForeGlass Direct-Originator Open Economic Data"
+type: dataset
+authors:
+  - name: "Comuvia LLC (ForeGlass)"
+    website: "https://foreglass.ai"
+version: "2026-11-30"
+date-released: "2026-11-30"
+url: "https://foreglass.ai/open-data/"
+repository-code: "https://github.com/comuvia/foreglass-open-data-examples"
+keywords:
+  - macroeconomics
+  - sec-edgar
+  - private-credit
+  - banking-tail-risk
+  - point-in-time
+  - duckdb
+  - parquet

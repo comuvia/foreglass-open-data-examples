@@ -1,0 +1,15 @@
+name: ForeGlass Open Data Examples CI
+on: [push, pull_request]
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install duckdb pandas comuvia
+      - run: python examples/duckdb_quickstart.py
+      - run: python examples/pandas_polars_quickstart.py
+      - run: python examples/foreglass_sdk_verify.py
+      - run: python examples/comuvia_sdk_verify_bundle.py
