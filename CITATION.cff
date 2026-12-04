@@ -5,8 +5,8 @@ type: dataset
 authors:
   - name: "Comuvia LLC (ForeGlass)"
     website: "https://foreglass.ai"
-version: "2026-11-30"
-date-released: "2026-11-30"
+version: "2026-12-03"
+date-released: "2026-12-03"
 url: "https://foreglass.ai/open-data/"
 repository-code: "https://github.com/comuvia/foreglass-open-data-examples"
 keywords:

@@ -1,6 +1,6 @@
 # ForeGlass Open Economic Data — Developer & AI Agent Examples
 
-Canonical catalog: **https://foreglass.ai/open-data/** · Hugging Face Hub: **https://huggingface.co/datasets/comuvia/foreglass-open-economic-data**
+Canonical catalog: **https://foreglass.ai/open-data/** · Hugging Face: **https://huggingface.co/datasets/comuvia/foreglass-open-economic-data** · Kaggle: **https://www.kaggle.com/datasets/comuvia/foreglass-open-economic-data**
 
 Zero-API-key, zero-FRED-clickwrap examples for querying ForeGlass direct-originator economic Parquet, CSV, and JSON datasets with **DuckDB**, **pandas**, **Polars**, **Hugging Face `datasets`**, **R**, **MCP (Model Context Protocol)**, and **`comuvia` SDK (`0.1.4`)** RFC 8785 verification.
 
@@ -47,11 +47,11 @@ Or discover every Parquet and Croissant URL directly via `https://foreglass.ai/l
 - `examples/comuvia_sdk_verify_bundle.py` — Seal and verify a ForeGlass dataset snapshot in an RFC 8785 evidence bundle using `comuvia` SDK (`0.1.4`, `verify_bundle`).
 - `examples/r_tidyverse_quickstart.R` — Direct CSV analysis in R.
 
-## All 13 Datasets
+## All 17 Datasets
 
 | Dataset ID | Rows | Cols | Direct Links |
 |---|---:|---:|---|
-| `us-minsky-keen-macro-dynamics-cube` | 299 | 32 | [Parquet](https://foreglass.ai/open-data/parquet/us-minsky-keen-macro-dynamics-cube.parquet) · [CSV](https://foreglass.ai/open-data/csv/us-minsky-keen-macro-dynamics-cube.csv) · [Page](https://foreglass.ai/open-data/us-minsky-keen-macro-dynamics-cube/) |
+| `us-minsky-keen-macro-dynamics-cube` | 299 | 36 | [Parquet](https://foreglass.ai/open-data/parquet/us-minsky-keen-macro-dynamics-cube.parquet) · [CSV](https://foreglass.ai/open-data/csv/us-minsky-keen-macro-dynamics-cube.csv) · [Page](https://foreglass.ai/open-data/us-minsky-keen-macro-dynamics-cube/) |
 | `us-bi-olap-tidy-macro-cube` | 308 | 16 | [Parquet](https://foreglass.ai/open-data/parquet/us-bi-olap-tidy-macro-cube.parquet) · [CSV](https://foreglass.ai/open-data/csv/us-bi-olap-tidy-macro-cube.csv) · [Page](https://foreglass.ai/open-data/us-bi-olap-tidy-macro-cube/) |
 | `us-treasury-par-yield-curve-pit` | 2,707 | 9 | [Parquet](https://foreglass.ai/open-data/parquet/us-treasury-par-yield-curve-pit.parquet) · [CSV](https://foreglass.ai/open-data/csv/us-treasury-par-yield-curve-pit.csv) · [Page](https://foreglass.ai/open-data/us-treasury-par-yield-curve-pit/) |
 | `us-credit-stress-ebp-pit` | 645 | 4 | [Parquet](https://foreglass.ai/open-data/parquet/us-credit-stress-ebp-pit.parquet) · [CSV](https://foreglass.ai/open-data/csv/us-credit-stress-ebp-pit.csv) · [Page](https://foreglass.ai/open-data/us-credit-stress-ebp-pit/) |
@@ -64,6 +64,10 @@ Or discover every Parquet and Croissant URL directly via `https://foreglass.ai/l
 | `us-household-balance-sheets-housing-pit` | 148 | 12 | [Parquet](https://foreglass.ai/open-data/parquet/us-household-balance-sheets-housing-pit.parquet) · [CSV](https://foreglass.ai/open-data/csv/us-household-balance-sheets-housing-pit.csv) · [Page](https://foreglass.ai/open-data/us-household-balance-sheets-housing-pit/) |
 | `global-macro-supply-chain-starter` | 322 | 26 | [Parquet](https://foreglass.ai/open-data/parquet/global-macro-supply-chain-starter.parquet) · [CSV](https://foreglass.ai/open-data/csv/global-macro-supply-chain-starter.csv) · [Page](https://foreglass.ai/open-data/global-macro-supply-chain-starter/) |
 | `us-banking-tail-risk-pit` | 107 | 34 | [Parquet](https://foreglass.ai/open-data/parquet/us-banking-tail-risk-pit.parquet) · [CSV](https://foreglass.ai/open-data/csv/us-banking-tail-risk-pit.csv) · [Page](https://foreglass.ai/open-data/us-banking-tail-risk-pit/) |
+| `us-sec-nport-cds-ai-bond-spreads-pit` | 72 | 11 | [Parquet](https://foreglass.ai/open-data/parquet/us-sec-nport-cds-ai-bond-spreads-pit.parquet) · [CSV](https://foreglass.ai/open-data/csv/us-sec-nport-cds-ai-bond-spreads-pit.csv) · [Page](https://foreglass.ai/open-data/us-sec-nport-cds-ai-bond-spreads-pit/) |
+| `us-treasury-fiscal-interest-debt-pit` | 310 | 23 | [Parquet](https://foreglass.ai/open-data/parquet/us-treasury-fiscal-interest-debt-pit.parquet) · [CSV](https://foreglass.ai/open-data/csv/us-treasury-fiscal-interest-debt-pit.csv) · [Page](https://foreglass.ai/open-data/us-treasury-fiscal-interest-debt-pit/) |
+| `global-credit-financial-crises-cube` | 9,380 | 34 | [Parquet](https://foreglass.ai/open-data/parquet/global-credit-financial-crises-cube.parquet) · [CSV](https://foreglass.ai/open-data/csv/global-credit-financial-crises-cube.csv) · [Page](https://foreglass.ai/open-data/global-credit-financial-crises-cube/) |
+| `us-fed-sloos-bank-lending-standards-pit` | 147 | 34 | [Parquet](https://foreglass.ai/open-data/parquet/us-fed-sloos-bank-lending-standards-pit.parquet) · [CSV](https://foreglass.ai/open-data/csv/us-fed-sloos-bank-lending-standards-pit.csv) · [Page](https://foreglass.ai/open-data/us-fed-sloos-bank-lending-standards-pit/) |
 
 ## Verification, Brief & Institutional Advisory
 
